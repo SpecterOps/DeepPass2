@@ -2,7 +2,8 @@
 
 A multi-layer secrets detection system using regex patterns, fine-tuned BERT, and LLM verification.
 
-**Blog Post**: [What's Your Secret?: Secret Scanning by DeepPass2](https://specterops.io/blog/2025/07/31/whats-your-secret-secret-scanning-by-deeppass2/)
+- **Blog Post**: [What's Your Secret?: Secret Scanning by DeepPass2](https://specterops.io/blog/2025/07/31/whats-your-secret-secret-scanning-by-deeppass2/)
+- **Model**: [Deeppass2-xlm-roberta](https://huggingface.co/gneeraj/deeppass2-bert)
 
 ## Overview
 
@@ -24,7 +25,7 @@ pip install -r requirements.txt
 - `utils/BERTprocessor.py` - BERT token classification
 - `utils/nprules.py` - Async regex checking
 - `regexRules.jsonl` - Regex patterns from [Nosey Parker](https://github.com/praetorian-inc/noseyparker) (one pattern per line)
-- Fine-tuned model at `path/to/merged-model` - Request model access from the Huggingface
+- Fine-tuned model at `path/to/merged-model` - Request model access from the Huggingface - [Huggingface](https://huggingface.co/gneeraj/deeppass2-bert)
 
 ### Environment Variables
 Create `.env` file:
